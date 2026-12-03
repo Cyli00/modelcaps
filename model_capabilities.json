@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/Cyli00/modelcaps@main/model_capabilities.schema.json",
-  "version": "2026-12-02",
-  "generated_at": "2026-12-02T20:17:49+00:00",
+  "version": "2026-12-03",
+  "generated_at": "2026-12-03T23:55:50+00:00",
   "sources": [
     "litellm",
     "openrouter"
@@ -3631,6 +3631,17 @@
       "imageOutput": false,
       "tool": true,
       "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "Step-5": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
       "embedding": false,
       "webSearch": false,
       "providers": [
@@ -8667,7 +8678,7 @@
       ]
     },
     "databricks-claude-sonnet-5-5": {
-      "imageInput": false,
+      "imageInput": true,
       "imageOutput": false,
       "tool": true,
       "reasoning": true,
@@ -9768,6 +9779,17 @@
         "openAICompatible"
       ]
     },
+    "deepseek-flash-latest:tee": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "deepseek-llama3.3-70b": {
       "imageInput": false,
       "imageOutput": false,
@@ -10015,17 +10037,6 @@
       "imageInput": false,
       "imageOutput": false,
       "tool": true,
-      "reasoning": true,
-      "embedding": false,
-      "webSearch": false,
-      "providers": [
-        "openAICompatible"
-      ]
-    },
-    "deepseek-r1t2-chimera": {
-      "imageInput": false,
-      "imageOutput": false,
-      "tool": false,
       "reasoning": true,
       "embedding": false,
       "webSearch": false,
@@ -10426,6 +10437,17 @@
       ]
     },
     "deepseek-v4.1-flash-1017:batch": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "deepseek-v4.1-flash-1017:tee": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -10848,6 +10870,17 @@
       "imageOutput": false,
       "tool": true,
       "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "diarization": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
       "embedding": false,
       "webSearch": false,
       "providers": [
@@ -12988,7 +13021,18 @@
         "openAICompatible"
       ]
     },
-    "flint-v1.0:free": {
+    "flint-latest:free": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "flint-v1.1:free": {
       "imageInput": false,
       "imageOutput": false,
       "tool": true,
@@ -15972,6 +16016,17 @@
         "openAICompatible"
       ]
     },
+    "glm-5.3-flash:tee": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "glm-5.3-flashx": {
       "imageInput": true,
       "imageOutput": false,
@@ -16204,6 +16259,17 @@
       ]
     },
     "glm-flash-latest": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "glm-flash-latest:tee": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -21614,6 +21680,17 @@
         "openAICompatible"
       ]
     },
+    "image-to-3d": {
+      "imageInput": false,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "image-to-image": {
       "imageInput": true,
       "imageOutput": true,
@@ -21645,28 +21722,6 @@
       "webSearch": false,
       "providers": [
         "openAICompatible"
-      ]
-    },
-    "imagen-3.0-fast-generate-001": {
-      "imageInput": false,
-      "imageOutput": true,
-      "tool": false,
-      "reasoning": false,
-      "embedding": false,
-      "webSearch": false,
-      "providers": [
-        "gemini"
-      ]
-    },
-    "imagen-3.0-generate-001": {
-      "imageInput": false,
-      "imageOutput": true,
-      "tool": false,
-      "reasoning": false,
-      "embedding": false,
-      "webSearch": false,
-      "providers": [
-        "gemini"
       ]
     },
     "imagen-4.0-ultra-generate-001": {
@@ -22187,7 +22242,7 @@
       ]
     },
     "jev-latest": {
-      "imageInput": false,
+      "imageInput": true,
       "imageOutput": false,
       "tool": false,
       "reasoning": false,
@@ -22198,7 +22253,7 @@
       ]
     },
     "jev-preview": {
-      "imageInput": false,
+      "imageInput": true,
       "imageOutput": false,
       "tool": false,
       "reasoning": false,
@@ -23182,6 +23237,17 @@
       ]
     },
     "laguna-xs-2.1": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "language_detection": {
       "imageInput": false,
       "imageOutput": false,
       "tool": false,
@@ -26241,6 +26307,17 @@
         "openAICompatible"
       ]
     },
+    "minimax-m4": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "minimax.minimax-m2": {
       "imageInput": false,
       "imageOutput": false,
@@ -28066,6 +28143,17 @@
         "openAICompatible"
       ]
     },
+    "multi-image-to-3d": {
+      "imageInput": false,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "multi-text": {
       "imageInput": false,
       "imageOutput": false,
@@ -28123,6 +28211,17 @@
     },
     "multiple-angles": {
       "imageInput": true,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "multiview-to-3d": {
+      "imageInput": false,
       "imageOutput": true,
       "tool": false,
       "reasoning": false,
@@ -30510,6 +30609,17 @@
       ]
     },
     "particle-1": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "particle-1:free": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -35272,6 +35382,17 @@
         "openAICompatible"
       ]
     },
+    "scribe_v3_live": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "sd3": {
       "imageInput": false,
       "imageOutput": true,
@@ -36076,17 +36197,6 @@
       ]
     },
     "solar-mini-4-5": {
-      "imageInput": false,
-      "imageOutput": false,
-      "tool": true,
-      "reasoning": true,
-      "embedding": false,
-      "webSearch": false,
-      "providers": [
-        "openAICompatible"
-      ]
-    },
-    "solar-mini4": {
       "imageInput": false,
       "imageOutput": false,
       "tool": true,
@@ -37297,10 +37407,10 @@
       ]
     },
     "system.ai.kimi-k3": {
-      "imageInput": false,
+      "imageInput": true,
       "imageOutput": false,
-      "tool": false,
-      "reasoning": false,
+      "tool": true,
+      "reasoning": true,
       "embedding": false,
       "webSearch": false,
       "providers": [
@@ -37508,6 +37618,17 @@
         "openAICompatible"
       ]
     },
+    "text-to-3d": {
+      "imageInput": false,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "text-to-image": {
       "imageInput": true,
       "imageOutput": true,
@@ -37564,6 +37685,17 @@
       ]
     },
     "text-unicorn@001": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "text_polishing": {
       "imageInput": false,
       "imageOutput": false,
       "tool": false,
@@ -41187,6 +41319,17 @@
         "openAICompatible"
       ]
     },
+    "zai-glm-5-4": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "zai-glm-latest": {
       "imageInput": false,
       "imageOutput": false,
@@ -41243,6 +41386,138 @@
       ]
     },
     "zephyr-7b-beta": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "zoom-scribe-ar": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "zoom-scribe-de": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "zoom-scribe-en": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "zoom-scribe-en-pro": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "zoom-scribe-es": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "zoom-scribe-fr": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "zoom-scribe-it": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "zoom-scribe-ja": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "zoom-scribe-ko": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "zoom-scribe-multilingual": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "zoom-scribe-pt": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "zoom-scribe-zh": {
       "imageInput": false,
       "imageOutput": false,
       "tool": false,
