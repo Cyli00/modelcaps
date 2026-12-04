@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/Cyli00/modelcaps@main/model_capabilities.schema.json",
-  "version": "2026-12-03",
-  "generated_at": "2026-12-03T23:55:50+00:00",
+  "version": "2026-12-04",
+  "generated_at": "2026-12-04T13:09:14+00:00",
   "sources": [
     "litellm",
     "openrouter"
@@ -10044,6 +10044,17 @@
         "openAICompatible"
       ]
     },
+    "deepseek-r1t2-chimera": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "deepseek-reasoner": {
       "imageInput": false,
       "imageOutput": false,
@@ -16005,6 +16016,17 @@
         "openAICompatible"
       ]
     },
+    "glm-5.3-flash-instant": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "glm-5.3-flash:batch": {
       "imageInput": true,
       "imageOutput": false,
@@ -16050,6 +16072,17 @@
       ]
     },
     "glm-5.3-fp4": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "glm-5.3-instant": {
       "imageInput": false,
       "imageOutput": false,
       "tool": true,
@@ -25592,6 +25625,17 @@
         "openAICompatible"
       ]
     },
+    "mesh-to-3d": {
+      "imageInput": false,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "meta-llama-3-70b": {
       "imageInput": false,
       "imageOutput": false,
@@ -27758,6 +27802,28 @@
         "openai"
       ]
     },
+    "moge-2": {
+      "imageInput": false,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "moge-3": {
+      "imageInput": false,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "moonshot-v1-128k": {
       "imageInput": false,
       "imageOutput": false,
@@ -28110,6 +28176,17 @@
         "openAICompatible"
       ]
     },
+    "multi-animation": {
+      "imageInput": false,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "multi-image-kontext-max": {
       "imageInput": false,
       "imageOutput": true,
@@ -28157,6 +28234,28 @@
     "multi-text": {
       "imageInput": false,
       "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "multi-view-to-3d": {
+      "imageInput": false,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "multicolor": {
+      "imageInput": false,
+      "imageOutput": true,
       "tool": false,
       "reasoning": false,
       "embedding": false,
@@ -34018,6 +34117,17 @@
         "openAICompatible"
       ]
     },
+    "qwen3.8-27b-instant": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "qwen3.8-27b:batch": {
       "imageInput": true,
       "imageOutput": false,
@@ -34689,6 +34799,17 @@
         "openAICompatible"
       ]
     },
+    "relief": {
+      "imageInput": false,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "relight": {
       "imageInput": true,
       "imageOutput": true,
@@ -34713,6 +34834,17 @@
     },
     "rembg-enhance": {
       "imageInput": true,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "remesh": {
+      "imageInput": false,
       "imageOutput": true,
       "tool": false,
       "reasoning": false,
@@ -35063,6 +35195,17 @@
         "openAICompatible"
       ]
     },
+    "retexture": {
+      "imageInput": false,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "retouch": {
       "imageInput": true,
       "imageOutput": true,
@@ -35096,10 +35239,21 @@
         "openAICompatible"
       ]
     },
+    "rigging": {
+      "imageInput": false,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "ripple-65b-preview": {
       "imageInput": false,
       "imageOutput": false,
-      "tool": true,
+      "tool": false,
       "reasoning": true,
       "embedding": false,
       "webSearch": false,
@@ -35899,6 +36053,17 @@
         "openAICompatible"
       ]
     },
+    "segment": {
+      "imageInput": false,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "semantic-ranker-default": {
       "imageInput": false,
       "imageOutput": false,
@@ -36518,6 +36683,17 @@
     "speed": {
       "imageInput": false,
       "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "split": {
+      "imageInput": false,
+      "imageOutput": true,
       "tool": false,
       "reasoning": false,
       "embedding": false,
@@ -37698,6 +37874,17 @@
     "text_polishing": {
       "imageInput": false,
       "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "texture": {
+      "imageInput": false,
+      "imageOutput": true,
       "tool": false,
       "reasoning": false,
       "embedding": false,
