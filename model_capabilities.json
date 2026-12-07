@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/Cyli00/modelcaps@main/model_capabilities.schema.json",
-  "version": "2026-12-06",
-  "generated_at": "2026-12-06T05:58:47+00:00",
+  "version": "2026-12-07",
+  "generated_at": "2026-12-07T06:28:13+00:00",
   "sources": [
     "litellm",
     "openrouter"
@@ -12031,7 +12031,7 @@
         "openAICompatible"
       ]
     },
-    "ernie-5.5-flash-preview:free": {
+    "ernie-5.5-flash-preview": {
       "imageInput": false,
       "imageOutput": false,
       "tool": true,
