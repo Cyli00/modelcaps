@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/Cyli00/modelcaps@main/model_capabilities.schema.json",
-  "version": "2026-12-07",
-  "generated_at": "2026-12-07T06:28:13+00:00",
+  "version": "2026-12-08",
+  "generated_at": "2026-12-08T09:57:35+00:00",
   "sources": [
     "litellm",
     "openrouter"
@@ -14286,6 +14286,17 @@
         "gemini"
       ]
     },
+    "gemini-3.1-flash-lite-image:batch": {
+      "imageInput": true,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "gemini"
+      ]
+    },
     "gemini-3.1-flash-lite-preview": {
       "imageInput": true,
       "imageOutput": false,
@@ -14924,6 +14935,17 @@
         "gemini"
       ]
     },
+    "gemini-nano-banana-2.1:batch": {
+      "imageInput": true,
+      "imageOutput": true,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "gemini"
+      ]
+    },
     "gemini-neon-latest": {
       "imageInput": true,
       "imageOutput": false,
@@ -15235,6 +15257,17 @@
       ]
     },
     "gemma-4-26b-a4b-it:free": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "gemma-4-26b-a4b-it:tee": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -15950,6 +15983,17 @@
         "openAICompatible"
       ]
     },
+    "glm-5.1:tee": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "glm-5.2": {
       "imageInput": false,
       "imageOutput": false,
@@ -15973,6 +16017,17 @@
       ]
     },
     "glm-5.2-maas": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "glm-5.2:tee": {
       "imageInput": false,
       "imageOutput": false,
       "tool": true,
@@ -21900,6 +21955,17 @@
         "openAICompatible"
       ]
     },
+    "inkling-2-mini:tee": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "inkling-2-small": {
       "imageInput": true,
       "imageOutput": false,
@@ -23479,6 +23545,17 @@
       ]
     },
     "ling-3.2-air": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "ling-3.2-flash": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -34227,6 +34304,17 @@
         "openAICompatible"
       ]
     },
+    "qwen4-35b-a3b:tee": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "qwen4-max": {
       "imageInput": true,
       "imageOutput": false,
@@ -37499,6 +37587,17 @@
       "imageOutput": false,
       "tool": false,
       "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "system.ai.amazon-ergo-1-0": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
       "embedding": false,
       "webSearch": false,
       "providers": [
