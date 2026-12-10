@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/Cyli00/modelcaps@main/model_capabilities.schema.json",
-  "version": "2026-12-09",
-  "generated_at": "2026-12-09T09:53:46+00:00",
+  "version": "2026-12-10",
+  "generated_at": "2026-12-10T13:11:50+00:00",
   "sources": [
     "litellm",
     "openrouter"
@@ -4102,17 +4102,6 @@
     "amazon.nova-2-sonic-v1:0": {
       "imageInput": false,
       "imageOutput": false,
-      "tool": false,
-      "reasoning": false,
-      "embedding": false,
-      "webSearch": false,
-      "providers": [
-        "openAICompatible"
-      ]
-    },
-    "amazon.nova-canvas-v1:0": {
-      "imageInput": false,
-      "imageOutput": true,
       "tool": false,
       "reasoning": false,
       "embedding": false,
@@ -8996,6 +8985,17 @@
         "openAICompatible"
       ]
     },
+    "databricks-glm-5-4": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "databricks-gpt-5": {
       "imageInput": false,
       "imageOutput": false,
@@ -10623,6 +10623,17 @@
         "openAICompatible"
       ]
     },
+    "deepseek-v4p1-flash-1017-flex-spot": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "deepseek-v4p1-flash-1017-spot": {
       "imageInput": true,
       "imageOutput": false,
@@ -10656,6 +10667,17 @@
         "openAICompatible"
       ]
     },
+    "deepseek-v4p1-flash-1017-us-spot": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "deepseek-v4p1-flash-spot": {
       "imageInput": true,
       "imageOutput": false,
@@ -10668,6 +10690,17 @@
       ]
     },
     "deepseek-v4p1-flash-us": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "deepseek-v4p1-flash-us-spot": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -10768,6 +10801,17 @@
     },
     "denoise": {
       "imageInput": true,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "dense-perception": {
+      "imageInput": false,
       "imageOutput": true,
       "tool": false,
       "reasoning": false,
@@ -11823,6 +11867,17 @@
       ]
     },
     "ember-1": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "ember-1-spot": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -16346,6 +16401,28 @@
         "openAICompatible"
       ]
     },
+    "glm-5p3-flash-flex-spot": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "glm-5p3-flash-spot": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "glm-5p3-flash-us": {
       "imageInput": true,
       "imageOutput": false,
@@ -16357,7 +16434,29 @@
         "openAICompatible"
       ]
     },
+    "glm-5p3-flash-us-spot": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "glm-5p3-flex": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "glm-5p3-flex-spot": {
       "imageInput": false,
       "imageOutput": false,
       "tool": true,
@@ -16380,6 +16479,17 @@
       ]
     },
     "glm-5p3-us": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "glm-5p3-us-spot": {
       "imageInput": false,
       "imageOutput": false,
       "tool": true,
@@ -21658,6 +21768,17 @@
         "openAICompatible"
       ]
     },
+    "hy4-flash-spot": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "hy4-preview": {
       "imageInput": false,
       "imageOutput": false,
@@ -22022,6 +22143,17 @@
       ]
     },
     "inkling-2-mini": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "inkling-2-mini-spot": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -23103,6 +23235,17 @@
         "openAICompatible"
       ]
     },
+    "kimi-k3-us-spot": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "kimi-k3.1-pro": {
       "imageInput": true,
       "imageOutput": false,
@@ -23159,6 +23302,17 @@
         "openAICompatible"
       ]
     },
+    "kimi-k3p1-pro-spot": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "kimi-k3p1-pro-ultrafast": {
       "imageInput": true,
       "imageOutput": false,
@@ -23171,6 +23325,17 @@
       ]
     },
     "kimi-k3p1-pro-us": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "kimi-k3p1-pro-us-spot": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -23459,6 +23624,17 @@
     "latentsync": {
       "imageInput": false,
       "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "layer-decomposition": {
+      "imageInput": false,
+      "imageOutput": true,
       "tool": false,
       "reasoning": false,
       "embedding": false,
@@ -28649,6 +28825,17 @@
         "openAICompatible"
       ]
     },
+    "muse-spark-open-spot": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "muse-voice-transcribe-1.0": {
       "imageInput": false,
       "imageOutput": false,
@@ -28749,6 +28936,17 @@
       ]
     },
     "nano-banana-2.1": {
+      "imageInput": false,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "nano-banana-3": {
       "imageInput": false,
       "imageOutput": true,
       "tool": false,
@@ -28914,6 +29112,17 @@
         "openAICompatible"
       ]
     },
+    "nemotron-3-ultra-nvfp4-spot": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "nemotron-3.5-asr-streaming-0.6b": {
       "imageInput": false,
       "imageOutput": false,
@@ -29069,6 +29278,17 @@
       ]
     },
     "nemotron-lightning-3p5-30b-a3b": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "nemotron-lightning-3p5-30b-a3b-spot": {
       "imageInput": false,
       "imageOutput": false,
       "tool": true,
@@ -30873,17 +31093,6 @@
       ]
     },
     "particle-1": {
-      "imageInput": true,
-      "imageOutput": false,
-      "tool": true,
-      "reasoning": true,
-      "embedding": false,
-      "webSearch": false,
-      "providers": [
-        "openAICompatible"
-      ]
-    },
-    "particle-1:free": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -34579,6 +34788,17 @@
         "openAICompatible"
       ]
     },
+    "qwen4-max-spot": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "qwq-32b": {
       "imageInput": false,
       "imageOutput": false,
@@ -34701,17 +34921,6 @@
       ]
     },
     "recamera": {
-      "imageInput": false,
-      "imageOutput": false,
-      "tool": false,
-      "reasoning": false,
-      "embedding": false,
-      "webSearch": false,
-      "providers": [
-        "openAICompatible"
-      ]
-    },
-    "recast": {
       "imageInput": false,
       "imageOutput": false,
       "tool": false,
@@ -37802,6 +38011,17 @@
         "openAICompatible"
       ]
     },
+    "svg-layering": {
+      "imageInput": false,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "swe-1.6": {
       "imageInput": false,
       "imageOutput": false,
@@ -38740,6 +38960,17 @@
         "openAICompatible"
       ]
     },
+    "upsample": {
+      "imageInput": false,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "upscale": {
       "imageInput": true,
       "imageOutput": true,
@@ -39020,17 +39251,6 @@
       "imageOutput": false,
       "tool": true,
       "reasoning": true,
-      "embedding": false,
-      "webSearch": false,
-      "providers": [
-        "openAICompatible"
-      ]
-    },
-    "us.amazon.nova-canvas-v1:0": {
-      "imageInput": false,
-      "imageOutput": true,
-      "tool": false,
-      "reasoning": false,
       "embedding": false,
       "webSearch": false,
       "providers": [
