@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/Cyli00/modelcaps@main/model_capabilities.schema.json",
-  "version": "2026-12-10",
-  "generated_at": "2026-12-10T13:11:50+00:00",
+  "version": "2026-12-11",
+  "generated_at": "2026-12-11T13:50:59+00:00",
   "sources": [
     "litellm",
     "openrouter"
@@ -565,6 +565,17 @@
       ]
     },
     "DeepSeek-V4.1-Flash-1017-fast": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "DeepSeek-V4.1-Flash-1017-spot": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -15144,6 +15155,28 @@
         "gemini"
       ]
     },
+    "gemini-transcribe-1": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "gemini"
+      ]
+    },
+    "gemini-transcribe-live-1": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "gemini"
+      ]
+    },
     "gemini_2.5_flash": {
       "imageInput": false,
       "imageOutput": true,
@@ -17820,17 +17853,6 @@
         "openai"
       ]
     },
-    "gpt-5-image": {
-      "imageInput": true,
-      "imageOutput": true,
-      "tool": false,
-      "reasoning": true,
-      "embedding": false,
-      "webSearch": false,
-      "providers": [
-        "openai"
-      ]
-    },
     "gpt-5-mini": {
       "imageInput": true,
       "imageOutput": false,
@@ -17849,17 +17871,6 @@
       "reasoning": true,
       "embedding": false,
       "webSearch": true,
-      "providers": [
-        "openai"
-      ]
-    },
-    "gpt-5-mini:batch": {
-      "imageInput": true,
-      "imageOutput": false,
-      "tool": true,
-      "reasoning": true,
-      "embedding": false,
-      "webSearch": false,
       "providers": [
         "openai"
       ]
@@ -17886,17 +17897,6 @@
         "openai"
       ]
     },
-    "gpt-5-nano:batch": {
-      "imageInput": true,
-      "imageOutput": false,
-      "tool": true,
-      "reasoning": true,
-      "embedding": false,
-      "webSearch": false,
-      "providers": [
-        "openai"
-      ]
-    },
     "gpt-5-pro": {
       "imageInput": true,
       "imageOutput": false,
@@ -17915,17 +17915,6 @@
       "reasoning": true,
       "embedding": false,
       "webSearch": true,
-      "providers": [
-        "openai"
-      ]
-    },
-    "gpt-5-pro:batch": {
-      "imageInput": true,
-      "imageOutput": false,
-      "tool": true,
-      "reasoning": true,
-      "embedding": false,
-      "webSearch": false,
       "providers": [
         "openai"
       ]
@@ -18668,17 +18657,6 @@
       ]
     },
     "gpt-5.6-terra:batch": {
-      "imageInput": true,
-      "imageOutput": false,
-      "tool": true,
-      "reasoning": true,
-      "embedding": false,
-      "webSearch": false,
-      "providers": [
-        "openai"
-      ]
-    },
-    "gpt-5:batch": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -30109,17 +30087,6 @@
       "reasoning": true,
       "embedding": false,
       "webSearch": true,
-      "providers": [
-        "openai"
-      ]
-    },
-    "o3:batch": {
-      "imageInput": true,
-      "imageOutput": false,
-      "tool": true,
-      "reasoning": true,
-      "embedding": false,
-      "webSearch": false,
       "providers": [
         "openai"
       ]
