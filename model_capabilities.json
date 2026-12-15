@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/Cyli00/modelcaps@main/model_capabilities.schema.json",
-  "version": "2026-12-14",
-  "generated_at": "2026-12-14T12:38:59+00:00",
+  "version": "2026-12-15",
+  "generated_at": "2026-12-15T18:30:18+00:00",
   "sources": [
     "litellm",
     "openrouter"
@@ -576,6 +576,17 @@
       ]
     },
     "DeepSeek-V4.1-Flash-1017-spot": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "DeepSeek-V4.1-Flash-1214": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -10524,6 +10535,17 @@
         "openAICompatible"
       ]
     },
+    "deepseek-v4.1-flash-1214:batch": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "deepseek-v4.1-flash-260910": {
       "imageInput": true,
       "imageOutput": false,
@@ -10679,6 +10701,39 @@
       ]
     },
     "deepseek-v4p1-flash-1017-us-spot": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "deepseek-v4p1-flash-1214": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "deepseek-v4p1-flash-1214-ultrafast": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "deepseek-v4p1-flash-1214-us": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -23810,17 +23865,6 @@
     },
     "ling-3.0-flash-fast": {
       "imageInput": false,
-      "imageOutput": false,
-      "tool": true,
-      "reasoning": true,
-      "embedding": false,
-      "webSearch": false,
-      "providers": [
-        "openAICompatible"
-      ]
-    },
-    "ling-3.0-flash-vl": {
-      "imageInput": true,
       "imageOutput": false,
       "tool": true,
       "reasoning": true,
