@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/Cyli00/modelcaps@main/model_capabilities.schema.json",
-  "version": "2026-12-16",
-  "generated_at": "2026-12-16T11:07:00+00:00",
+  "version": "2026-12-17",
+  "generated_at": "2026-12-17T04:47:15+00:00",
   "sources": [
     "litellm",
     "openrouter"
@@ -587,6 +587,28 @@
       ]
     },
     "DeepSeek-V4.1-Flash-1214": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "DeepSeek-V4.1-Flash-1214-Fast": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "DeepSeek-V4.1-Flash-1214-spot": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -15133,6 +15155,17 @@
         "gemini"
       ]
     },
+    "gemini-live-1": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": true,
+      "providers": [
+        "gemini"
+      ]
+    },
     "gemini-live-2.5-flash-native-audio": {
       "imageInput": true,
       "imageOutput": false,
@@ -15149,6 +15182,17 @@
       "imageOutput": false,
       "tool": true,
       "reasoning": false,
+      "embedding": false,
+      "webSearch": true,
+      "providers": [
+        "gemini"
+      ]
+    },
+    "gemini-live-duplex-1": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
       "embedding": false,
       "webSearch": true,
       "providers": [
@@ -22802,6 +22846,17 @@
         "openAICompatible"
       ]
     },
+    "jev-1.16.0": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "jev-latest": {
       "imageInput": true,
       "imageOutput": false,
@@ -28970,6 +29025,28 @@
       ]
     },
     "muse-image-1.0": {
+      "imageInput": false,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "muse-image-2": {
+      "imageInput": false,
+      "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "muse-image-2.0": {
       "imageInput": false,
       "imageOutput": true,
       "tool": false,
@@ -38431,7 +38508,7 @@
       ]
     },
     "system.ai.gemini-4-hydrogen": {
-      "imageInput": false,
+      "imageInput": true,
       "imageOutput": false,
       "tool": false,
       "reasoning": true,
