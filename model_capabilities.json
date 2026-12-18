@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/Cyli00/modelcaps@main/model_capabilities.schema.json",
-  "version": "2026-12-17",
-  "generated_at": "2026-12-17T04:47:15+00:00",
+  "version": "2026-12-18",
+  "generated_at": "2026-12-18T04:05:00+00:00",
   "sources": [
     "litellm",
     "openrouter"
@@ -2647,7 +2647,29 @@
         "openAICompatible"
       ]
     },
+    "Nemotron-3-Nano-Omni-Reasoning-30B-A3B": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "Nemotron-3-Ultra-550b-a55b": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "Nemotron-3.5-Lightning-30B-A3B": {
       "imageInput": false,
       "imageOutput": false,
       "tool": true,
@@ -10612,6 +10634,17 @@
         "openAICompatible"
       ]
     },
+    "deepseek-v4.1-flash-1214:tee": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "deepseek-v4.1-flash-260910": {
       "imageInput": true,
       "imageOutput": false,
@@ -10778,6 +10811,17 @@
       ]
     },
     "deepseek-v4p1-flash-1214": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "deepseek-v4p1-flash-1214-flex": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -27222,6 +27266,50 @@
         "openAICompatible"
       ]
     },
+    "mistral-5-0-flash": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "mistral-5-0-nano": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "mistral-5-flash": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "mistral-5-nano": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "mistral-7B-Instruct-v0.1": {
       "imageInput": false,
       "imageOutput": false,
@@ -28683,17 +28771,6 @@
         "openAICompatible"
       ]
     },
-    "morph-v3-fast:batch": {
-      "imageInput": false,
-      "imageOutput": false,
-      "tool": false,
-      "reasoning": false,
-      "embedding": false,
-      "webSearch": false,
-      "providers": [
-        "openAICompatible"
-      ]
-    },
     "morph-v3-large": {
       "imageInput": false,
       "imageOutput": false,
@@ -29049,6 +29126,17 @@
     "muse-image-2.0": {
       "imageInput": false,
       "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "muse-realtime-voice-1.0": {
+      "imageInput": false,
+      "imageOutput": false,
       "tool": false,
       "reasoning": false,
       "embedding": false,
@@ -31413,6 +31501,17 @@
       ]
     },
     "parse-v5.0": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "parse-v5.1": {
       "imageInput": false,
       "imageOutput": false,
       "tool": false,
@@ -35042,17 +35141,6 @@
         "openAICompatible"
       ]
     },
-    "qwen3.8-flash-next": {
-      "imageInput": true,
-      "imageOutput": false,
-      "tool": true,
-      "reasoning": true,
-      "embedding": false,
-      "webSearch": false,
-      "providers": [
-        "openAICompatible"
-      ]
-    },
     "qwen3.8-max": {
       "imageInput": true,
       "imageOutput": false,
@@ -38567,6 +38655,17 @@
       "imageOutput": false,
       "tool": true,
       "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "system.ai.typesafeai-jev-1-16-0": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
       "embedding": false,
       "webSearch": false,
       "providers": [
