@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/Cyli00/modelcaps@main/model_capabilities.schema.json",
-  "version": "2026-12-20",
-  "generated_at": "2026-12-20T03:48:31+00:00",
+  "version": "2026-12-21",
+  "generated_at": "2026-12-21T04:09:45+00:00",
   "sources": [
     "litellm",
     "openrouter"
@@ -5738,6 +5738,17 @@
         "openAICompatible"
       ]
     },
+    "bivia": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "blend": {
       "imageInput": true,
       "imageOutput": true,
@@ -9648,6 +9659,17 @@
     "deblur": {
       "imageInput": true,
       "imageOutput": true,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "dec-1": {
+      "imageInput": true,
+      "imageOutput": false,
       "tool": false,
       "reasoning": false,
       "embedding": false,
@@ -22638,6 +22660,17 @@
       ]
     },
     "inkling-2-small": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "inkling-2-small:tee": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
