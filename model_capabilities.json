@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/Cyli00/modelcaps@main/model_capabilities.schema.json",
-  "version": "2026-12-22",
-  "generated_at": "2026-12-22T05:42:08+00:00",
+  "version": "2026-12-23",
+  "generated_at": "2026-12-23T04:55:06+00:00",
   "sources": [
     "litellm",
     "openrouter"
@@ -7025,6 +7025,17 @@
         "anthropic"
       ]
     },
+    "claude-opus-5-6@default": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "anthropic"
+      ]
+    },
     "claude-opus-5.5": {
       "imageInput": true,
       "imageOutput": false,
@@ -7048,6 +7059,17 @@
       ]
     },
     "claude-opus-5.6": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "anthropic"
+      ]
+    },
+    "claude-opus-5.6:batch": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -7245,6 +7267,17 @@
         "anthropic"
       ]
     },
+    "claude-sonnet-5-6@default": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "anthropic"
+      ]
+    },
     "claude-sonnet-5.5": {
       "imageInput": true,
       "imageOutput": false,
@@ -7268,6 +7301,17 @@
       ]
     },
     "claude-sonnet-5.6": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "anthropic"
+      ]
+    },
+    "claude-sonnet-5.6:batch": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -15529,6 +15573,17 @@
         "gemini"
       ]
     },
+    "gemini-nano-banana-3:batch": {
+      "imageInput": true,
+      "imageOutput": true,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "gemini"
+      ]
+    },
     "gemini-neon-latest": {
       "imageInput": true,
       "imageOutput": false,
@@ -22191,17 +22246,6 @@
       "imageOutput": false,
       "tool": true,
       "reasoning": false,
-      "embedding": false,
-      "webSearch": false,
-      "providers": [
-        "openAICompatible"
-      ]
-    },
-    "hermes-4-405b": {
-      "imageInput": false,
-      "imageOutput": false,
-      "tool": false,
-      "reasoning": true,
       "embedding": false,
       "webSearch": false,
       "providers": [
@@ -29024,6 +29068,17 @@
         "openAICompatible"
       ]
     },
+    "mono": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "moonshot-v1-128k": {
       "imageInput": false,
       "imageOutput": false,
@@ -32062,6 +32117,17 @@
       ]
     },
     "particle-1": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "particle-1:free": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -39145,6 +39211,28 @@
         "openAICompatible"
       ]
     },
+    "system.ai.claude-opus-5-6": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "system.ai.claude-sonnet-5-6": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "system.ai.deepseek-v4-flash-0731": {
       "imageInput": false,
       "imageOutput": false,
@@ -39179,6 +39267,17 @@
       ]
     },
     "system.ai.gemini-4-neon": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "system.ai.gemini-helium": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -39759,17 +39858,6 @@
       "tool": false,
       "reasoning": false,
       "embedding": true,
-      "webSearch": false,
-      "providers": [
-        "openAICompatible"
-      ]
-    },
-    "toolcall-fast:free": {
-      "imageInput": false,
-      "imageOutput": false,
-      "tool": true,
-      "reasoning": false,
-      "embedding": false,
       "webSearch": false,
       "providers": [
         "openAICompatible"
