@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/Cyli00/modelcaps@main/model_capabilities.schema.json",
-  "version": "2026-12-24",
-  "generated_at": "2026-12-24T05:00:02+00:00",
+  "version": "2026-12-25",
+  "generated_at": "2026-12-25T04:48:23+00:00",
   "sources": [
     "litellm",
     "openrouter"
@@ -4165,6 +4165,17 @@
         "openAICompatible"
       ]
     },
+    "amazon-ergo-1.0": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "amazon.nova-2-5-sonic": {
       "imageInput": false,
       "imageOutput": false,
@@ -5716,6 +5727,17 @@
         "openAICompatible"
       ]
     },
+    "beam-contributor": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "best": {
       "imageInput": false,
       "imageOutput": false,
@@ -5776,6 +5798,17 @@
       "imageOutput": false,
       "tool": false,
       "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "big-pickle": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
       "embedding": false,
       "webSearch": false,
       "providers": [
@@ -7991,6 +8024,28 @@
       "webSearch": false,
       "providers": [
         "openai"
+      ]
+    },
+    "cohere-embed-v5-fast": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": true,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "cohere-embed-v5-pro": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": true,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
       ]
     },
     "cohere-rerank-v4.0-fast": {
@@ -10898,7 +10953,29 @@
         "openAICompatible"
       ]
     },
+    "deepseek-v4.1-flash-free": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "deepseek-v4.1-flash-maas": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "deepseek-v4.1-flash-ultra-fast": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -12592,6 +12669,17 @@
         "openAICompatible"
       ]
     },
+    "ernie-5-5-flash-preview": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "ernie-5.1": {
       "imageInput": false,
       "imageOutput": false,
@@ -12619,6 +12707,17 @@
       "imageOutput": true,
       "tool": false,
       "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "ernie-light-dt-1-0": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
       "embedding": false,
       "webSearch": false,
       "providers": [
@@ -13659,6 +13758,17 @@
         "openAICompatible"
       ]
     },
+    "flint-v1.1-free": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "flint-v1.1:free": {
       "imageInput": false,
       "imageOutput": false,
@@ -14452,6 +14562,17 @@
       ]
     },
     "fugu-max": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": true,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "fugu-max-v2-0": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -17193,6 +17314,17 @@
         "openAICompatible"
       ]
     },
+    "glm-5p4": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "glm-5v-turbo": {
       "imageInput": true,
       "imageOutput": false,
@@ -18913,7 +19045,7 @@
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
-      "reasoning": false,
+      "reasoning": true,
       "embedding": false,
       "webSearch": false,
       "providers": [
@@ -19499,6 +19631,17 @@
       "reasoning": true,
       "embedding": false,
       "webSearch": true,
+      "providers": [
+        "openai"
+      ]
+    },
+    "gpt-6-luna-decision": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
       "providers": [
         "openai"
       ]
@@ -21966,6 +22109,17 @@
         "openAICompatible"
       ]
     },
+    "grok-voice-tts-1.0": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "grok4.6": {
       "imageInput": false,
       "imageOutput": false,
@@ -22549,6 +22703,17 @@
         "openAICompatible"
       ]
     },
+    "hy4-flash-free": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "hy4-flash-spot": {
       "imageInput": true,
       "imageOutput": false,
@@ -22573,6 +22738,28 @@
     },
     "hy4.1-flash": {
       "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "iceman-contributor-free": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "iceman-free": {
+      "imageInput": false,
       "imageOutput": false,
       "tool": true,
       "reasoning": true,
@@ -22851,6 +23038,17 @@
       "imageOutput": true,
       "tool": false,
       "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "in.anthropic.claude-haiku-4-5-20251001-v1:0": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
       "embedding": false,
       "webSearch": false,
       "providers": [
@@ -23440,7 +23638,29 @@
         "openAICompatible"
       ]
     },
+    "jev-1.14": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "jev-1.14.0": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "jev-1.16": {
       "imageInput": true,
       "imageOutput": false,
       "tool": false,
@@ -24160,6 +24380,17 @@
         "openai"
       ]
     },
+    "kimi-k3.1-pro-fast": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "kimi-k3.1-pro-highspeed": {
       "imageInput": true,
       "imageOutput": false,
@@ -24194,6 +24425,17 @@
       ]
     },
     "kimi-k3.1-pro:tee": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "kimi-k3.2-flash": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -24469,6 +24711,17 @@
       ]
     },
     "kling_4_flash": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "kokoro-82m": {
       "imageInput": false,
       "imageOutput": false,
       "tool": false,
@@ -26415,6 +26668,17 @@
         "openAICompatible"
       ]
     },
+    "loop": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "looping-video": {
       "imageInput": false,
       "imageOutput": false,
@@ -27431,6 +27695,17 @@
       ]
     },
     "mimo-v2.6-flash": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "mimo-v2.6-flash-free": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -29728,6 +30003,28 @@
         "openAICompatible"
       ]
     },
+    "muse-ember-1.1-free": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "muse-glimmer-1-5-30b": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "muse-glimmer-1.5": {
       "imageInput": true,
       "imageOutput": false,
@@ -30301,6 +30598,17 @@
         "openAICompatible"
       ]
     },
+    "nemotron-3.5-lightning-free": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "nemotron-3.5-lightning:free": {
       "imageInput": false,
       "imageOutput": false,
@@ -30339,6 +30647,17 @@
       "imageOutput": false,
       "tool": true,
       "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "nemotron-3.5-super-vl-free": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
       "embedding": false,
       "webSearch": false,
       "providers": [
@@ -31314,6 +31633,17 @@
       ]
     },
     "oathbreaker-glm-5.3-flash": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "oathbreaker-glm-5.4": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -37528,7 +37858,51 @@
         "openAICompatible"
       ]
     },
+    "search-deep-lite": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "search-deep-reasoning": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "search-fast": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "search-instant": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "search-lite": {
       "imageInput": false,
       "imageOutput": false,
       "tool": false,
@@ -40325,8 +40699,19 @@
         "openAICompatible"
       ]
     },
+    "unlimited-ocr-2": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "unlimited-svg": {
-      "imageInput": false,
+      "imageInput": true,
       "imageOutput": true,
       "tool": false,
       "reasoning": false,
@@ -42530,6 +42915,17 @@
       ]
     },
     "voxtral-small-transcribe-latest": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "voxtral-tts-3": {
       "imageInput": false,
       "imageOutput": false,
       "tool": false,
