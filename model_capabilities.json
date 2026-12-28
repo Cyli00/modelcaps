@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/Cyli00/modelcaps@main/model_capabilities.schema.json",
-  "version": "2026-12-27",
-  "generated_at": "2026-12-27T04:31:27+00:00",
+  "version": "2026-12-28",
+  "generated_at": "2026-12-28T04:56:23+00:00",
   "sources": [
     "litellm",
     "openrouter"
@@ -13132,7 +13132,7 @@
       ]
     },
     "eu.mistral.pixtral-large-2502-v1:0": {
-      "imageInput": false,
+      "imageInput": true,
       "imageOutput": false,
       "tool": true,
       "reasoning": false,
@@ -22219,6 +22219,28 @@
         "openAICompatible"
       ]
     },
+    "guardian-1-decider": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "guardian-decider-latest": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "guardrails": {
       "imageInput": false,
       "imageOutput": false,
@@ -22787,6 +22809,17 @@
       "reasoning": true,
       "embedding": false,
       "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "hydra-1-flash": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": true,
       "providers": [
         "openAICompatible"
       ]
@@ -23661,6 +23694,28 @@
       ]
     },
     "jev": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "jev-1.13": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "jev-1.13-free": {
       "imageInput": true,
       "imageOutput": false,
       "tool": false,
@@ -27596,7 +27651,7 @@
       ]
     },
     "meta.llama4-maverick-17b-instruct-v1:0": {
-      "imageInput": false,
+      "imageInput": true,
       "imageOutput": false,
       "tool": true,
       "reasoning": false,
@@ -27607,7 +27662,7 @@
       ]
     },
     "meta.llama4-scout-17b-instruct-v1:0": {
-      "imageInput": false,
+      "imageInput": true,
       "imageOutput": false,
       "tool": true,
       "reasoning": false,
@@ -29278,7 +29333,7 @@
       ]
     },
     "mistral.pixtral-large-2502-v1:0": {
-      "imageInput": false,
+      "imageInput": true,
       "imageOutput": false,
       "tool": true,
       "reasoning": false,
@@ -30059,6 +30114,17 @@
       ]
     },
     "muse-glimmer-1.5": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "muse-glimmer-1.5:tee": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -41591,7 +41657,7 @@
       ]
     },
     "us.meta.llama4-maverick-17b-instruct-v1:0": {
-      "imageInput": false,
+      "imageInput": true,
       "imageOutput": false,
       "tool": true,
       "reasoning": false,
@@ -41602,7 +41668,7 @@
       ]
     },
     "us.meta.llama4-scout-17b-instruct-v1:0": {
-      "imageInput": false,
+      "imageInput": true,
       "imageOutput": false,
       "tool": true,
       "reasoning": false,
@@ -41613,7 +41679,7 @@
       ]
     },
     "us.mistral.pixtral-large-2502-v1:0": {
-      "imageInput": false,
+      "imageInput": true,
       "imageOutput": false,
       "tool": true,
       "reasoning": false,
