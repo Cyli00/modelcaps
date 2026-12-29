@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/Cyli00/modelcaps@main/model_capabilities.schema.json",
-  "version": "2026-12-28",
-  "generated_at": "2026-12-28T04:56:23+00:00",
+  "version": "2026-12-29",
+  "generated_at": "2026-12-29T06:01:29+00:00",
   "sources": [
     "litellm",
     "openrouter"
@@ -6905,17 +6905,6 @@
       ]
     },
     "claude-opus-4.1": {
-      "imageInput": true,
-      "imageOutput": false,
-      "tool": true,
-      "reasoning": true,
-      "embedding": false,
-      "webSearch": false,
-      "providers": [
-        "anthropic"
-      ]
-    },
-    "claude-opus-4.1:batch": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -14836,17 +14825,6 @@
         "gemini"
       ]
     },
-    "gemini-2.5-pro-preview": {
-      "imageInput": true,
-      "imageOutput": false,
-      "tool": true,
-      "reasoning": true,
-      "embedding": false,
-      "webSearch": false,
-      "providers": [
-        "gemini"
-      ]
-    },
     "gemini-2.5-pro-preview-tts": {
       "imageInput": true,
       "imageOutput": false,
@@ -17326,6 +17304,17 @@
       ]
     },
     "glm-5p4": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "glm-5p4-spot": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
@@ -39761,6 +39750,17 @@
         "openAICompatible"
       ]
     },
+    "stt-translate": {
+      "imageInput": false,
+      "imageOutput": false,
+      "tool": false,
+      "reasoning": false,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "style": {
       "imageInput": false,
       "imageOutput": true,
@@ -39893,7 +39893,29 @@
         "openAICompatible"
       ]
     },
+    "system.ai.claude-fable-5-1-pre-efs-zdr": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
     "system.ai.claude-fable-5-2": {
+      "imageInput": true,
+      "imageOutput": false,
+      "tool": true,
+      "reasoning": true,
+      "embedding": false,
+      "webSearch": false,
+      "providers": [
+        "openAICompatible"
+      ]
+    },
+    "system.ai.claude-fable-5-2-pre-efs-zdr": {
       "imageInput": true,
       "imageOutput": false,
       "tool": true,
